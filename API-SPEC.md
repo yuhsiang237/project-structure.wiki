@@ -100,7 +100,7 @@ Request:
 }
 ```
 Response:
-```
+```json
 {
     "data": {
         "orderNumber": "C202208290152",
@@ -120,8 +120,8 @@ Request:
  }   
 }
 ```
-Response
-```
+Response:
+```json
 {
     "data": true
 }
@@ -137,9 +137,8 @@ Request:
  }   
 }
 ```
-
-Response
-```
+Response:
+```json
 {
     "data": true
 }
