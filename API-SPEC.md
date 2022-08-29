@@ -1,5 +1,10 @@
 # Order
+
+The default server url : https://localhost:44379/  
+example:https://localhost:44379/order/UpdateOrderAsync
+
 ## Order/GetOrderListAsync
+Method:POST  
 Request:
 ```json
 {
@@ -67,6 +72,7 @@ Response:
 ```
 
 ## Order/GetOrderAsync
+Method:POST  
 Request:
 ```json
 {
@@ -89,6 +95,7 @@ Response:
 ```
 
 ## Order/CreateOrderAsync
+Method:POST  
 Request:
 ```json
 {
@@ -110,6 +117,7 @@ Response:
 ```
 
 ## Order/UpdateOrderAsync
+Method:POST  
 Request:
 ```json
 {
@@ -128,6 +136,7 @@ Response:
 ```
 
 ## Order/DeleteOrderAsync
+Method:POST  
 Request:
 ```json
 {
